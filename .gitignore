@@ -1,0 +1,26 @@
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# GIS temporary files
+*.aux.xml
+*.ovr
+*.gpkg-wal
+*.gpkg-shm
+
+# Large exports
+*.tif
+*.tiff
+*.zip
