@@ -84,8 +84,7 @@ Users must provide their own accessible GEE assets and verify the input dataset 
 
 ## Citation
 
-Please cite the original NatureMap dataset and associated research publication when using the source data.
-
+Bhattarai, C. (2026)
 ## License
 
 MIT License, subject to the licenses and usage conditions of the original datasets.
